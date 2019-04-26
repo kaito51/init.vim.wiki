@@ -1,3 +1,3 @@
 Welcome to the init.vim wiki!
 
-config.json : ~/.config/powerline-shell
+config.json : ~/.config/powerline-shell/
